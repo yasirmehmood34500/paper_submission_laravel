@@ -132,7 +132,6 @@ Route::middleware(['auth'])->group(function () {
     });
 });
 
-
 Route::controller(LoginController::class)->group(function () {
     Route::get('login', 'login_page')->name('login');
     Route::post('login', 'login_req')->name('login_req');
